@@ -27,6 +27,12 @@ para así poner la marca o sacarla dependiendo de la distancia.
 
 Este método se lo pasaremos a onMapClick() junto con upDateUI(), para que al tocar en el mapa este actualice las variables de nuestra posición y calcule la  nueva distancia comprobando así si se mostrará la marca o no.
 
+Implementación del Código QR importando las clases 
+IntentIntegrator.java y IntentResult.java de la librería zxing para poder trabajar con los códigos QR.
+
+Al hacer una pulsación larga en el mapa nos llamara otra activity para leer el QR para asi activar la otra pista 
+y averiguar la nueva distancia.
+
            
 
 
